@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f4f6f9;
+}
+
+/* SIDEBAR FIXED */
+.leftPanel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100dvh;
+  background: #111827;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+/* INPUT */
+.leftPanel input,
+.leftPanel textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.leftPanel button {
+  padding: 12px;
+  background: #2563eb;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+}
+
+/* MAIN */
+.rightPanel {
+  margin-left: 300px;
+  padding: 20px;
+  min-height: 100dvh;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skill {
+  padding: 6px 10px;
+  border-radius: 20px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.green {
+  background: #dcfce7;
+}
+
+.red {
+  background: #fee2e2;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .leftPanel {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .rightPanel {
+    margin-left: 0;
+  }
+}
